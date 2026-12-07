@@ -1,0 +1,18 @@
+#!name=YouTube tvOS 去广告补充
+#!desc=Apple TV 实验性中插广告过滤补丁，配合可莉 YouTube 去广告插件使用。
+#!author=KINAX
+#!tag=去广告
+#!system=tvOS
+#!date=2026-12-07
+
+# v0.1.0：仅针对 player/ad_break 接口，尚未完成 tvOS 实机验证。
+# 保留原插件；如出现播放卡顿、重试或异常，禁用本补丁即可回滚。
+# 不拦截 browse、player、next 或 googlevideo 视频流。
+# 参考：https://github.com/Maasea/sgmodule/issues/110
+# 上游：https://github.com/mihoyo-typ/KeleeOne/blob/Loon/Plugin/YouTube_remove_ads.lpx
+
+[Rewrite]
+^https:\/\/youtubei(?:-att)?\.googleapis\.com\/youtubei\/v1\/player\/ad_break(?:\?|$) reject-200
+
+[MitM]
+hostname = youtubei.googleapis.com, youtubei-att.googleapis.com
