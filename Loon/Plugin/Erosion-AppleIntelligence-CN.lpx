@@ -1,0 +1,48 @@
+#!name=Erosion 国行 Apple 智能与来电询问分流
+#!desc=由 Erosion 模块转换：国行 Siri 与普通话来电询问直连，指定域名返回真实 IP；Apple Intelligence、PCC 和第三方 AI 服务使用插件绑定的 AI 策略组（请手动选择）。
+#!tag=Erosion
+#!date=2026-12-24
+
+[General]
+skip-proxy = guzzoni.apple.com
+real-ip = guzzoni.apple.com, *.guzzoni.apple.com, *.siri.apple.com
+
+[Rule]
+# 1. 国行 Siri 与普通话来电询问
+DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT
+DOMAIN-SUFFIX,siri.apple.com,DIRECT
+DOMAIN,dejavu.apple.com,DIRECT
+DOMAIN,sequoia.apple.com,DIRECT
+DOMAIN-SUFFIX,smoot.apple.com,DIRECT
+
+# 2. Apple Intelligence 区域定位、PCC 与匿名令牌
+DOMAIN,gspe1-ssl.ls.apple.com,PROXY
+DOMAIN,api-siri-prod.apple.com,PROXY
+DOMAIN-SUFFIX,issuer.apple.com,PROXY
+DOMAIN-SUFFIX,ropes.apple.com,PROXY
+DOMAIN,mask-api.icloud.com,PROXY
+DOMAIN,mask.icloud.com,PROXY
+DOMAIN,mask-h2.icloud.com,PROXY
+DOMAIN-SUFFIX,app.apple.com,PROXY
+DOMAIN-SUFFIX,apple-relay.apple.com,PROXY
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,PROXY
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,PROXY
+DOMAIN-SUFFIX,apple-relay.akamaized.net,PROXY
+DOMAIN-SUFFIX,cp4.cloudflare.com,PROXY
+
+# 3. Siri ChatGPT 扩展、视觉智能及第三方 AI 服务
+DOMAIN-SUFFIX,openai.com,PROXY
+DOMAIN-SUFFIX,chatgpt.com,PROXY
+DOMAIN-SUFFIX,sora.com,PROXY
+DOMAIN-SUFFIX,oaistatic.com,PROXY
+DOMAIN-SUFFIX,oaiusercontent.com,PROXY
+DOMAIN-SUFFIX,chatgpt.livekit.cloud,PROXY
+DOMAIN,lens.google.com,PROXY
+DOMAIN-SUFFIX,gemini.google.com,PROXY
+DOMAIN,gemini.gstatic.com,PROXY
+DOMAIN,generativelanguage.googleapis.com,PROXY
+DOMAIN-SUFFIX,anthropic.com,PROXY
+DOMAIN-SUFFIX,claude.ai,PROXY
+DOMAIN-SUFFIX,claudeusercontent.com,PROXY
+DOMAIN-SUFFIX,x.ai,PROXY
+DOMAIN-SUFFIX,grok.com,PROXY
