@@ -1,0 +1,33 @@
+# Erosion - Apple Intelligence、PCC 与第三方 AI 服务
+# 来源：Erosion-AppleIntelligence-CN.sgmodule
+# 在 Loon 中将本规则集绑定至 AI 策略。
+# 更新时间：2026-12-24
+
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,api-siri-prod.apple.com
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN-SUFFIX,ropes.apple.com
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask.icloud.com
+DOMAIN,mask-h2.icloud.com
+DOMAIN-SUFFIX,app.apple.com
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN,lens.google.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN,gemini.gstatic.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com

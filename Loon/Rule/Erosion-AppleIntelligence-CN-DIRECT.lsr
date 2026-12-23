@@ -1,0 +1,10 @@
+# Erosion - 国行 Siri 与普通话来电询问
+# 来源：Erosion-AppleIntelligence-CN.sgmodule
+# 在 Loon 中将本规则集绑定至 DIRECT 策略。
+# 更新时间：2026-12-24
+
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN,dejavu.apple.com
+DOMAIN,sequoia.apple.com
+DOMAIN-SUFFIX,smoot.apple.com

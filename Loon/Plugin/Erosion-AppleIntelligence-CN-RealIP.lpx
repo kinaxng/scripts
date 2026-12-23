@@ -1,0 +1,7 @@
+#!name=Erosion 国行 Apple 智能真实 IP
+#!desc=配合 Erosion DIRECT 与 AI 规则集使用，保留原模块的 Siri 真实 IP 和 HTTP 代理绕过设置；本插件不包含分流规则。
+#!category=Erosion
+
+[General]
+skip-proxy = guzzoni.apple.com
+real-ip = guzzoni.apple.com, *.guzzoni.apple.com, *.siri.apple.com
